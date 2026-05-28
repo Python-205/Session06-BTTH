@@ -34,14 +34,18 @@ print("-------------------------------------")
 # Câu 3
 total_produce = 0
 number_containers = 0
-count = 0
+
 
 while True:
-    number_containers = input("Nhập số lượng thùng hàng")
+    n = input("Nhập số lượng sản phẩm:")
     if number_containers<0:
         print("Số lượng không hợp lệ, bỏ qua thùng này!")
     elif number_containers ==0:
         break
     else:
-        count += 1
-        
+        total_produce += 1
+
+
+print("\n--- KẾT QUẢ THỐNG KÊ ---")
+print(f"Tổng số thùng hàng hợp lệ đã đếm: {number_containers}")
+print(f"Tổng số lượng sản phẩm thu được: {total_produce}")
